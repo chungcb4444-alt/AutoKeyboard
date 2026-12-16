@@ -1,12 +1,27 @@
 **English** | [Tiếng Việt](README.vi.md)
 
-# Auto Keyboard
+<h1 align="center">
+  <img src="docs/images/keyboard.png" width="56" alt=""><br>
+  Auto Keyboard
+</h1>
 
-**v1.0.4 · Windows 10/11 x64 · Portable**
+<p align="center">Repeat a single key at your own pace. Pause automatically when you leave the selected window.</p>
 
-Auto Keyboard presses and releases one selected key at a regular interval. Choose a number of repetitions or stop the task yourself. Opening the app restores the last saved profile and leaves the task idle.
+<p align="center">
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/download/v1.0.4/AutoKeyboard.exe"><img src="docs/images/exe-en.svg" alt="Download EXE" width="168"></a>
+  &nbsp;
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/download/v1.0.4/AutoKeyboard-v1.0.4-Windows-x64.zip"><img src="docs/images/zip-en.svg" alt="Download ZIP" width="168"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4">v1.0.4</a> &nbsp;·&nbsp; Windows 10/11 x64 &nbsp;·&nbsp; Portable &nbsp;·&nbsp; No Python required
+</p>
+
+![Auto Keyboard in dark mode, set to press A five times at one-second intervals](docs/images/editor-en.png)
 
 ## Download and run
+
+The app opens idle with your last saved profile. Press <kbd>F6</kbd> to start or stop. Hold <kbd>F12</kbd> for an emergency stop.
 
 1. Open [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4) and expand **Assets**.
 2. Download **AutoKeyboard.exe** for the standalone app, or **AutoKeyboard-v1.0.4-Windows-x64.zip** for the app, both guides and an EXE checksum. Extract the ZIP before running.
@@ -38,11 +53,15 @@ Focus changes can race with a press. Use only where automation is allowed, stay 
 
 ## Shortcuts and preferences
 
+| Profiles | Settings |
+| :---: | :---: |
+| [![Saved key and timing presets in light mode](docs/images/profiles-en.png)](docs/images/profiles-en.png) | [![Language, shortcuts and tray preferences](docs/images/settings-en.png)](docs/images/settings-en.png) |
+
 | Default | Action |
 | --- | --- |
-| F6 | Toggle start/stop |
-| F6 / F7 | Start / stop when separate shortcuts are enabled |
-| Hold F12 | Emergency stop during countdown, running or pause |
+| <kbd>F6</kbd> | Toggle start/stop |
+| <kbd>F6</kbd> / <kbd>F7</kbd> | Start / stop when separate shortcuts are enabled |
+| Hold <kbd>F12</kbd> | Emergency stop during countdown, running or pause |
 
 Open **Settings** to choose separate shortcuts or override shortcuts for the current profile. Click the shortcut button, press a physical key and click **Apply**. Avoid conflicts with the task key or other applications. If registration fails, change the conflicting shortcut and apply again. F12 may also reach the active application. A very short tap may be missed.
 
@@ -57,6 +76,9 @@ Saved profiles and preferences are in `data\library.json` beside the EXE. If the
 The project owner reported success with Roblox on their own v1.0.4 setup. Other experiences, configurations and versions remain unverified. Background operation in Roblox is unsupported. A successful Windows send does not prove that the destination accepted it. The app does not bypass protection mechanisms. Stop if the destination rejects input. Locking or suspending the system stops the task. Restart it manually.
 
 ## Development from source
+
+<details>
+<summary>Set up Python, run tests and build the portable EXE</summary>
 
 Use 64-bit Python on Windows. The release environment used Python 3.13.14, PySide6 Essentials 6.12.1, pytest 9.2.0 and PyInstaller 6.22.3. From the repository root in PowerShell, install the dependencies and launch the app.
 
@@ -83,6 +105,8 @@ The build script runs tests, packages a single EXE with `AutoKeyboard.spec`, smo
 | `scripts/`, `AutoKeyboard.spec`, `requirements.txt` | Build and dependencies |
 | `docs/` | [Architecture](docs/architecture.md) and [testing and release checks](docs/testing.md) |
 
+</details>
+
 ## Report an issue
 
-Check the [changelog](https://github.com/chungcb4444-alt/AutoKeyboard/blob/v1.0.4/CHANGELOG.md) and [open an issue](https://github.com/chungcb4444-alt/AutoKeyboard/issues/new) with your Windows version, app version, focus mode, Scan code setting, steps, expected result, actual result and any error code. Mention whether the Notepad test worked. Remove personal information from screenshots. Do not attach your profile library, tokens or private documents.
+Check the [changelog](CHANGELOG.md) and [open an issue](https://github.com/chungcb4444-alt/AutoKeyboard/issues/new) with your Windows version, app version, focus mode, Scan code setting, steps, expected result, actual result and any error code. Mention whether the Notepad test worked. Remove personal information from screenshots. Do not attach your profile library, tokens or private documents.

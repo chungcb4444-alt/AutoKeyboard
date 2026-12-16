@@ -1,12 +1,27 @@
 [English](README.md) | **Tiếng Việt**
 
-# Auto Keyboard
+<h1 align="center">
+  <img src="docs/images/keyboard.png" width="56" alt=""><br>
+  Auto Keyboard
+</h1>
 
-**v1.0.4 · Windows 10/11 x64 · Bản portable**
+<p align="center">Tự nhấn và nhả một phím theo chu kỳ bạn chọn. Tự tạm dừng khi bạn chuyển khỏi cửa sổ đích.</p>
 
-Auto Keyboard tự nhấn và nhả một phím theo chu kỳ. Bạn có thể chọn số lần lặp hoặc chủ động dừng. Khi mở, ứng dụng khôi phục hồ sơ đã lưu gần nhất và chờ bạn bắt đầu.
+<p align="center">
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/download/v1.0.4/AutoKeyboard.exe"><img src="docs/images/exe-vi.svg" alt="Tải bản EXE" width="168"></a>
+  &nbsp;
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/download/v1.0.4/AutoKeyboard-v1.0.4-Windows-x64.zip"><img src="docs/images/zip-vi.svg" alt="Tải bản ZIP" width="168"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4">v1.0.4</a> &nbsp;·&nbsp; Windows 10/11 x64 &nbsp;·&nbsp; Chạy trực tiếp &nbsp;·&nbsp; Không cần cài Python
+</p>
+
+![Auto Keyboard ở chế độ tối, đặt nhấn A năm lần, mỗi lần cách nhau một giây](docs/images/editor-vi.png)
 
 ## Tải và mở ứng dụng
+
+Ứng dụng mở hồ sơ đã lưu gần nhất và chờ bạn bắt đầu. Nhấn <kbd>F6</kbd> để bật hoặc dừng. Giữ <kbd>F12</kbd> để dừng khẩn cấp.
 
 1. Truy cập [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4), mở **Assets**.
 2. Tải **AutoKeyboard.exe** nếu chỉ cần ứng dụng. Gói **AutoKeyboard-v1.0.4-Windows-x64.zip** có thêm hai hướng dẫn và mã kiểm tra EXE. Giải nén trước khi chạy.
@@ -38,11 +53,15 @@ Vẫn có thể gửi nhầm khi đổi cửa sổ đúng lúc nhấn. Chỉ dù
 
 ## Phím tắt và tùy chọn
 
+| Hồ sơ | Cài đặt |
+| :---: | :---: |
+| [![Danh sách hồ sơ và chu kỳ ở chế độ sáng](docs/images/profiles-vi.png)](docs/images/profiles-vi.png) | [![Ngôn ngữ, phím tắt và khay hệ thống](docs/images/settings-vi.png)](docs/images/settings-vi.png) |
+
 | Mặc định | Tác dụng |
 | --- | --- |
-| F6 | Bật hoặc dừng tác vụ |
-| F6 / F7 | Bắt đầu / dừng khi bật hai phím riêng |
-| Giữ F12 | Dừng khẩn cấp khi đếm ngược, đang chạy hoặc tạm dừng |
+| <kbd>F6</kbd> | Bật hoặc dừng tác vụ |
+| <kbd>F6</kbd> / <kbd>F7</kbd> | Bắt đầu / dừng khi bật hai phím riêng |
+| Giữ <kbd>F12</kbd> | Dừng khẩn cấp khi đếm ngược, đang chạy hoặc tạm dừng |
 
 Mở **Cài đặt** để chọn hai phím riêng hoặc đặt phím tắt riêng cho hồ sơ hiện tại. Bấm nút phím tắt, nhấn phím thật rồi bấm **Áp dụng**. Tránh trùng phím tác vụ hoặc phím tắt của ứng dụng khác. Nếu đăng ký lỗi, đổi phím bị trùng rồi áp dụng lại. F12 có thể đồng thời tác động lên cửa sổ đang mở. Bấm quá nhanh có thể không được nhận.
 
@@ -57,6 +76,9 @@ Mở **Cài đặt** để chọn hai phím riêng hoặc đặt phím tắt ri�
 Chủ dự án đã xác nhận v1.0.4 hoạt động với Roblox trong điều kiện thử của mình. Chưa xác minh các trải nghiệm, cấu hình hoặc phiên bản khác. Không hỗ trợ Roblox chạy nền. Windows báo gửi thành công chưa đủ để kết luận ứng dụng đích đã nhận. Công cụ không vượt cơ chế bảo vệ. Nếu ứng dụng đích từ chối, hãy dừng lại. Khóa máy hoặc cho máy ngủ sẽ dừng tác vụ. Cần tự bắt đầu lại.
 
 ## Phát triển từ mã nguồn
+
+<details>
+<summary>Cài đặt Python, kiểm thử và đóng gói EXE portable</summary>
 
 Dùng Python 64 bit trên Windows. Môi trường đóng gói dùng Python 3.13.14, PySide6 Essentials 6.12.1, pytest 9.2.0 và PyInstaller 6.22.3. Tại thư mục gốc của dự án, mở PowerShell để cài thư viện và chạy ứng dụng.
 
@@ -83,6 +105,8 @@ Script chạy kiểm thử, tạo EXE một tệp bằng `AutoKeyboard.spec`, ki
 | `scripts/`, `AutoKeyboard.spec`, `requirements.txt` | Công cụ đóng gói và thư viện |
 | `docs/` | [Kiến trúc](docs/architecture.md) và [kiểm thử, xác minh bản phát hành](docs/testing.md) |
 
+</details>
+
 ## Báo lỗi
 
-Xem [lịch sử phiên bản](https://github.com/chungcb4444-alt/AutoKeyboard/blob/v1.0.4/CHANGELOG.md) rồi [tạo báo lỗi](https://github.com/chungcb4444-alt/AutoKeyboard/issues/new). Ghi phiên bản Windows, phiên bản ứng dụng, chế độ cửa sổ, trạng thái Scan code, cách tái hiện, kết quả mong đợi, kết quả thực tế và mã lỗi nếu có. Cho biết kết quả thử với Notepad. Che dữ liệu cá nhân trong ảnh. Không đính kèm thư viện hồ sơ, token hay tài liệu riêng tư.
+Xem [lịch sử phiên bản](CHANGELOG.md) rồi [tạo báo lỗi](https://github.com/chungcb4444-alt/AutoKeyboard/issues/new). Ghi phiên bản Windows, phiên bản ứng dụng, chế độ cửa sổ, trạng thái Scan code, cách tái hiện, kết quả mong đợi, kết quả thực tế và mã lỗi nếu có. Cho biết kết quả thử với Notepad. Che dữ liệu cá nhân trong ảnh. Không đính kèm thư viện hồ sơ, token hay tài liệu riêng tư.
