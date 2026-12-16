@@ -26,4 +26,4 @@
 - Initial Windows x64 portable application for repeating one press and release.
 - Added timing, repeat limits, countdown, foreground window handling, global shortcuts, JSON profiles, tray controls, two languages and two themes.
 
-See the [development and test log](docs/08-progress.md) for historical builds and outstanding manual checks.
+See the [test record](docs/testing.md) for release checks, checksums and outstanding manual tests.

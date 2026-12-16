@@ -8,7 +8,7 @@ Auto Keyboard presses and releases one selected key at a regular interval. Choos
 
 ## Download and run
 
-1. Open [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4) and expand **Assets**. Sign in with an account that has repository access.
+1. Open [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4) and expand **Assets**.
 2. Download **AutoKeyboard.exe** for the standalone app, or **AutoKeyboard-v1.0.4-Windows-x64.zip** for the app, both guides and an EXE checksum. Extract the ZIP before running.
 3. Put the EXE in a writable folder. Compare its SHA-256 with the release notes using `Get-FileHash .\AutoKeyboard.exe -Algorithm SHA256` in PowerShell.
 4. Run **AutoKeyboard.exe** as a regular user. No Python installation, administrator rights, account or internet connection is required to run it. Only one instance opens. If already open, check the taskbar or tray.
@@ -81,7 +81,7 @@ The build script runs tests, packages a single EXE with `AutoKeyboard.spec`, smo
 | `main.py`, `src/autokeyboard/` | Entry point, app, UI, core engine, models and Windows services |
 | `tests/`, `pytest.ini` | Unit and integration tests |
 | `scripts/`, `AutoKeyboard.spec`, `requirements.txt` | Build and dependencies |
-| `docs/`, `prompts/`, `resources/` | Design, test history, development prompts and resource folders |
+| `docs/` | [Architecture](docs/architecture.md) and [testing and release checks](docs/testing.md) |
 
 ## Report an issue
 

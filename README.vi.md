@@ -8,7 +8,7 @@ Auto Keyboard tự nhấn và nhả một phím theo chu kỳ. Bạn có thể c
 
 ## Tải và mở ứng dụng
 
-1. Truy cập [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4), mở **Assets**. Đăng nhập bằng tài khoản có quyền truy cập kho mã.
+1. Truy cập [GitHub Releases](https://github.com/chungcb4444-alt/AutoKeyboard/releases/tag/v1.0.4), mở **Assets**.
 2. Tải **AutoKeyboard.exe** nếu chỉ cần ứng dụng. Gói **AutoKeyboard-v1.0.4-Windows-x64.zip** có thêm hai hướng dẫn và mã kiểm tra EXE. Giải nén trước khi chạy.
 3. Đặt EXE trong thư mục có quyền ghi. Đối chiếu SHA-256 với ghi chú phát hành bằng lệnh PowerShell `Get-FileHash .\AutoKeyboard.exe -Algorithm SHA256`.
 4. Mở **AutoKeyboard.exe** bằng tài khoản Windows thông thường. Khi chạy, ứng dụng không yêu cầu cài Python, quyền quản trị, tài khoản riêng hoặc Internet. Chỉ mở được một phiên. Nếu đã mở, hãy kiểm tra thanh tác vụ hoặc khay hệ thống.
@@ -81,7 +81,7 @@ Script chạy kiểm thử, tạo EXE một tệp bằng `AutoKeyboard.spec`, ki
 | `main.py`, `src/autokeyboard/` | Điểm khởi chạy, ứng dụng, giao diện, bộ xử lý tác vụ, mô hình và dịch vụ Windows |
 | `tests/`, `pytest.ini` | Kiểm thử đơn vị và tích hợp |
 | `scripts/`, `AutoKeyboard.spec`, `requirements.txt` | Công cụ đóng gói và thư viện |
-| `docs/`, `prompts/`, `resources/` | Thiết kế, lịch sử kiểm thử, hướng dẫn phát triển và tài nguyên |
+| `docs/` | [Kiến trúc](docs/architecture.md) và [kiểm thử, xác minh bản phát hành](docs/testing.md) |
 
 ## Báo lỗi
 

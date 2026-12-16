@@ -1,6 +1,0 @@
-# Yêu cầu v1.0
-FR01: Một phím duy nhất, bấm rồi nhả; không tổ hợp, không giữ liên tục. FR02: hộp thoại nhận phím vật lý, tự đóng khi hợp lệ; Cancel giữ giá trị cũ. Hỗ trợ chữ, số, F, điều hướng, Numpad và phân biệt trái/phải khi API cho phép; phím không hỗ trợ báo rõ.
-FR03: Chu kỳ giờ/phút/giây/ms; thời gian nhấn ms. FR04: lặp vô hạn hoặc N lần; đếm ngược tùy chỉnh. FR05: hotkey chung Start/Stop hoặc hai phím riêng, chọn bằng phím thật; F12 dừng khẩn cấp (đề xuất).
-FR06: Active Window tiếp tục gửi vào cửa sổ đang focus kể cả khi chuyển ứng dụng, cảnh báo rõ trước khi bật. Target Foreground chỉ gửi khi cửa sổ đã chọn có focus, tự tiếp tục khi quay lại; nếu đóng thì dừng. Background Target chỉ là nghiên cứu khả thi, không cam kết và không fallback sang Active Window.
-FR07: Profile tạo, sửa, đổi tên, sao chép, xóa, import/export JSON, tải profile gần nhất nhưng không tự chạy. FR08: Taskbar và System Tray, menu Show/Stop/Exit. FR09: Sidebar Auto Keyboard, Profiles, Settings; VI/EN, Dark/Light. FR10: trạng thái, bộ đếm, thời gian chạy. FR11: EXE portable Windows x64, không cần Python cài sẵn.
-Roblox là môi trường dự kiến, không phải tích hợp chính thức. Chỉ thử khi được phép; không vượt cơ chế bảo vệ. Auto Mouse, multi-action, ghi/phát macro ngoài phạm vi.

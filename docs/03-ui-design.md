@@ -1,6 +1,0 @@
-# Giao diện
-Sidebar trái: Auto Keyboard / Profiles / Settings. Header tên app, phiên bản, nút theme. Dark nền trung tính, accent xanh, Light tương phản rõ; không animation nặng. Bố cục co giãn, DPI Windows, tab order, label dễ đọc.
-Auto Keyboard: chọn Profile; ô phím lớn + Chọn phím; thời gian nhấn; 4 ô chu kỳ; radio vô hạn/N; chọn Active Window hoặc cửa sổ cụ thể (foreground); cảnh báo focus; đếm ngược; thời gian chạy, trạng thái (từ 1.0.3, bộ đếm chỉ dùng nội bộ); Start/Stop và lưu. Background chỉ hiển thị không khả dụng nếu chưa chứng minh hỗ trợ. Không hiển thị lựa chọn giả như đã hoạt động.
-Dialog chọn phím: modal, “Nhấn một phím bất kỳ / Press any key”, nhận key-down không auto-repeat, kiểm tra xung đột, đóng khi hợp lệ; nút Cancel/X; Esc có thể chọn làm phím nên không dùng Esc để hủy mặc định. Tạm vô hiệu hotkey Start khi capture, chỉ cho capture lúc idle. Không ghi phím ngoài dialog.
-Profiles: danh sách tên, phím, chu kỳ, chế độ; New/Edit/Duplicate/Rename/Delete/Import/Export. Xác nhận xóa, không xóa profile cuối nếu chưa tạo mặc định.
-Settings: VI/EN dịch toàn bộ nhãn/thông báo; Dark/Light; toggle/separate hotkeys; F12 emergency; Taskbar/Tray; Always on Top tùy chọn. Từ v1.0.4, mặc định Dark, English, F6 toggle, F7 stop riêng, 3s delay. Tray có Show/Stop/Exit. Đóng X mặc định thoát an toàn; minimize theo setting. Khóa sửa cấu hình khi chạy.
